@@ -2,6 +2,8 @@
 
 A Discord bot that monitors Pokémon GO promo codes and sends Discord alerts when new codes are discovered.
 
+![discord-promo-code-alert](screenshots/discord-promo-code-alert.png)
+
 ## Features
 
 - Automatically checks for new Pokémon GO promo codes
